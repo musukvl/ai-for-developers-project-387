@@ -1,9 +1,6 @@
 name: Scheduled OpenCode Task
 
 on:
-  schedule:
-    # 00:00 UTC+3 so the report is ready for the morning review.
-    - cron: "0 21 * * *"
   workflow_dispatch:
 
 permissions:
