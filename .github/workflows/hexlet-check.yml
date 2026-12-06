@@ -6,11 +6,7 @@
 name: hexlet-check
 
 on:
-  push:
-    branches:
-      - '**'
-    tags:
-      - '**'
+  workflow_dispatch:
 
 jobs:
   build:
